@@ -1,0 +1,13 @@
+{
+  "name": "bountysource-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "babel-jest": "^29.0.0",
+    "@babel/preset-env": "^7.0.0",
+    "eslint": "^8.0.0"
+  }
+}
